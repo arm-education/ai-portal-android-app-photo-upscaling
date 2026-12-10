@@ -46,8 +46,6 @@
     <string name="inference_failed">Upscaling failed: %1$s</string>
     <string name="import_before_running">Add a supported ExecuTorch model before upscaling.</string>
     <string name="choose_before_running">Choose a photo before upscaling.</string>
-    <string name="quicksr_title">QuickSRNetSmall</string>
-    <string name="sesr_title">SESR-M5</string>
     <string name="realesr_title">RealESR-general-x4v3</string>
     <string name="upscale_mode_description">4× upscaling · ExecuTorch CPU</string>
     <string name="upscale_missing">Add a supported ExecuTorch model to upscale your photo.</string>

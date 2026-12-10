@@ -27,7 +27,7 @@ public final class ModelImporter {
                 for (ModelProfile candidate : ModelProfile.ALL) {
                     if (hash.toString().equals(candidate.sha256)) { p = candidate; break; }
                 }
-                if (p == null) throw new IOException("Unsupported model. Import QuickSRNetSmall, SESR-M5, or RealESR-general-x4v3 from the supplied downloader.");
+                if (p == null) throw new IOException("Unsupported model. Import RealESR-general-x4v3 from the supplied downloader.");
             }
             if (!hash.toString().equals(p.sha256)) throw new IOException("Model does not match " + p.name + ". Select its matching model, or download the pinned package again.");
             File dest=installed(dir,p);
